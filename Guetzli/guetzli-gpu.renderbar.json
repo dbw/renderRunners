@@ -1,0 +1,18 @@
+{
+    "application": "renderBar",
+    "formatVersion": 1,
+    "taskRunner": {
+        "arguments": "--verbose --nomemlimit ${file} ${fileDir}\\${fileStem}_guetzli.jpg",
+        "description": "Compresses PNG, JPEG and TIFF images to Guetzli JPEGs with the CUDA/OpenCL encoder.",
+        "enabled": true,
+        "executable": "C:\\Tools\\guetzli.exe",
+        "extensions": "png;jpg;tif;tiff",
+        "fileTemplates": [
+        ],
+        "icon": "guetzli.svg",
+        "id": "renderrunners-guetzli-gpu",
+        "name": "Guetzli GPU",
+        "priority": "default",
+        "workload": "gpu"
+    }
+}

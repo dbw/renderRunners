@@ -1,0 +1,18 @@
+{
+    "application": "renderBar",
+    "formatVersion": 1,
+    "taskRunner": {
+        "arguments": "--nomemlimit ${file} ${fileDir}\\${fileStem}_guetzli.jpg",
+        "description": "Compresses PNG and JPEG images to Guetzli JPEGs with the original command line encoder.",
+        "enabled": true,
+        "executable": "C:\\Tools\\guetzli_windows_x86-64.exe",
+        "extensions": "png;jpg",
+        "fileTemplates": [
+        ],
+        "icon": "guetzli.svg",
+        "id": "renderrunners-guetzli-cpu",
+        "name": "Guetzli",
+        "priority": "default",
+        "workload": "cpu"
+    }
+}

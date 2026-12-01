@@ -22,6 +22,11 @@ Blender/
 BlackmagicFusion/
   README.md
   fusion-render.renderbar.json
+Guetzli/
+  README.md
+  guetzli.svg
+  guetzli-cpu.renderbar.json
+  guetzli-gpu.renderbar.json
 LightWave3D/
   README.md
   lightwave3d-render.renderbar.json
