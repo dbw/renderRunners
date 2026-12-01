@@ -1,0 +1,19 @@
+{
+  "application": "renderBar",
+  "formatVersion": 1,
+  "taskRunner": {
+    "id": "renderrunners-maya-render",
+    "name": "Maya Render",
+    "description": "Renders Maya scenes over the extracted frame range.",
+    "executable": "C:\\Program Files\\Autodesk\\Maya2025\\bin\\Render.exe",
+    "icon": "",
+    "arguments": "-s ${framestart} -e ${frameend} -b ${step} -rd \"${fileDir}\" \"${file}\"",
+    "extensions": "ma;mb",
+    "priority": "belowNormal",
+    "workload": "cpu",
+    "enabled": true,
+    "fileTemplates": [
+      "Render Range %framestart% %frameend% %step%"
+    ]
+  }
+}

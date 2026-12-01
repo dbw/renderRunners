@@ -1,0 +1,17 @@
+{
+  "application": "renderBar",
+  "formatVersion": 1,
+  "taskRunner": {
+    "id": "renderrunners-blender-render",
+    "name": "Blender",
+    "description": "Batch-renders Blender scenes and writes numbered image sequences.",
+    "executable": "C:\\Program Files\\Blender Foundation\\Blender 4.2\\blender.exe",
+    "icon": "",
+    "arguments": "-b \"${file}\" -o \"${fileDir}/${fileStem}_####\" -a",
+    "extensions": "blend",
+    "priority": "default",
+    "workload": "cpuGpu",
+    "enabled": true,
+    "fileTemplates": []
+  }
+}

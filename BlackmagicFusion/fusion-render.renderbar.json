@@ -1,0 +1,17 @@
+{
+  "application": "renderBar",
+  "formatVersion": 1,
+  "taskRunner": {
+    "id": "renderrunners-fusion-render",
+    "name": "Blackmagic Fusion Render",
+    "description": "Renders Fusion compositions over the extracted frame range.",
+    "executable": "C:\\Program Files\\Blackmagic Design\\Fusion Render Node 21\\FusionRenderNode.exe",
+    "icon": "",
+    "arguments": "-s ${framestart} -e ${frameend} -b ${step} -rd \"${fileDir}\" \"${file}\"",
+    "extensions": "comp;dfq",
+    "priority": "belowNormal",
+    "workload": "cpuGpu",
+    "enabled": true,
+    "fileTemplates": []
+  }
+}

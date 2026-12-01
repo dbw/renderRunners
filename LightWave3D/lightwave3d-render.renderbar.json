@@ -1,0 +1,21 @@
+{
+  "application": "renderBar",
+  "formatVersion": 1,
+  "taskRunner": {
+    "id": "renderrunners-lightwave3d-render",
+    "name": "LightWave 3D Render",
+    "description": "Renders LightWave scenes with the extracted frame range.",
+    "executable": "C:\\Program Files\\NewTek\\LightWave_2020.0.3\\bin\\lwsn.exe",
+    "icon": "",
+    "arguments": "-3 \"${file}\" ${firstframe} ${lastframe} ${framestep}",
+    "extensions": "lws",
+    "priority": "default",
+    "workload": "cpu",
+    "enabled": true,
+    "fileTemplates": [
+      "FirstFrame %firstframe%",
+      "LastFrame %lastframe%",
+      "FrameStep %framestep%"
+    ]
+  }
+}
