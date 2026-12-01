@@ -6,6 +6,9 @@
 
 Task runner files for [renderBar](https://renderbar.db-w.com), shared as JSON.
 
+renderBar documentation, including task runner options and command line
+variables: <https://wiki.db-w.com/renderbar>.
+
 Each application has its own directory containing one or more
 `*.renderbar.json` files, a `README.md`, and optionally icon files used by the
 runners.
