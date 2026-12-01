@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/renderBar_icon.png" alt="renderBar" width="128" height="128">
+</p>
+
 # renderRunners
 
 Task runner files for [renderBar](https://renderbar.db-w.com), shared as JSON.
